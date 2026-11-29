@@ -124,3 +124,7 @@ Core functions that should not depend on an infotainment surface include, at min
 Convenience electrification is optional. Power windows, power locks, motorized handles, powered seats, and similar features are not requirements. Prefer the mechanical solution when it is cheaper, simpler, and easier to repair; use a powered solution only when it wins on the whole-system trade without creating unnecessary dependency.
 
 Software may make the vehicle better. It must not make ownership conditional.
+
+## 11. Verify the outcome, not the intervention
+
+The success of an intervention must be measured by its effect on the original problem, not by successful execution of the intervention. Detect and define the original failure condition and acceptance criterion; diagnose; remediate within authority; independently re-observe the original condition at the real affected boundary; close only when outcome evidence meets the criterion. A successful command, merge, restart, acknowledgment, or remediation receipt alone is not proof of restoration. If verification fails or is unavailable, preserve the unresolved state and evidence; provide a reachable authorized recovery path or explicitly identify the blocker. Verification must not depend solely on the mechanism that performed the repair. Repair the pipe. Measure the flow. Vehicle repairs require safe, appropriate tests of the original defect and relevant safety criteria; parts replacement or a cleared diagnostic code alone does not establish roadworthiness.
